@@ -1,0 +1,11 @@
+# Python cache and notebook checkpoints
+__pycache__/
+**/__pycache__/
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Local training artifacts
+saved/
+
+# Third-party runtime files (do not version)
+3rdparty/StarCraftII/
